@@ -65,7 +65,7 @@ clap = { workspace = true }
 clap_complete = "4.5.8"
 clap_complete_nushell = "4.5.4"
 fs-err = { workspace = true }
-rpassword = "7.0"
+rpassword = "7.5"
 semver = { workspace = true }
 rustix = { workspace = true }
 runtime-format = "0.1.3"
